@@ -1,7 +1,7 @@
 # Awesome-Database-Storage-Engine
 # Awesome-Database-Storage-Engine
 
-# Top Database Developer Workspace Ecosystem
+## Top Database Developer Workspace Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Database IDEs, Visual Schema Designers, Collaborative SQL/NoSQL Editors, Internal Admin Panels & Branching Workspaces*  
