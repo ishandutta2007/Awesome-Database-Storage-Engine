@@ -104,6 +104,14 @@ The broader global **Database Management System (DBMS)** market is valued at **$
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Database-Storage-Engine&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Database-Storage-Engine&type=date&legend=top-left)
 
+## 💖 Support
+
+Thank you for checking out **Awesome Database Storage Engine**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new storage engines or updates
+- 📢 **Sharing** it with your team and the database systems community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance
+
 ## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
