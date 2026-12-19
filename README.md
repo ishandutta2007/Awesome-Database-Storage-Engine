@@ -23,14 +23,11 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[MongoDB Atlas (WiredTiger)](https://www.mongodb.com/atlas)**  
-  **Managed MongoDB with WiredTiger as the default storage engine.** **WiredTiger uses B-trees for indexes and supports LSM-trees as an alternative storage structure** [citation:1]. **Optimistic concurrency control** with intent locks at global, database, and collection levels—conflicts trigger transparent retries [citation:4][citation:10]. **Checkpoints** serve as recovery points; the previous checkpoint remains valid while a new one is written [citation:4]. **Dynamic ticket algorithm** (MongoDB 7.0+) adjusts concurrent read/write transactions based on cluster load [citation:4]. Best for teams wanting MongoDB's document model with WiredTiger's proven B-tree/LSM hybrid internals.
-
-- **[Amazon DynamoDB](https://aws.amazon.com/dynamodb/)**  
-  **Managed key-value and document database with a proprietary storage engine.** Uses **partitioned B-tree** internals for its storage layer. Positioned for serverless workloads needing predictable single-digit millisecond latency at any scale. Pricing is pay-per-request or provisioned capacity.
-
-- **[Google Cloud Bigtable](https://cloud.google.com/bigtable)**  
-  **Managed wide-column store built on Google's LSM-tree heritage.** Bigtable was the **first database based on LSM-trees**, predating LevelDB and RocksDB [citation:1]. Positioned for high-throughput analytical and operational workloads.
+| Platform | Description | Pricing (Starting Tier) | Free Tier Limits | Company Size (Annual Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Amazon DynamoDB](https://aws.amazon.com/dynamodb/)** | Managed key-value and document database using partitioned B-tree internals for predictable single-digit millisecond latency at any scale. | Starts at **$0.25/GB-month** (Standard storage) + **$1.25/million** write request units and **$0.25/million** read request units (On-Demand). | **Always Free (Forever):** **25 GB** storage, **25 WCU**, **25 RCU** (Provisioned mode), **25 rWCUs** (Global Tables), and **2.5M** DynamoDB Streams read requests/month. | **~$716.92B** (Amazon, FY2025) |
+| **[Google Cloud Bigtable](https://cloud.google.com/bigtable)** | Managed wide-column store built on Google's LSM-tree heritage (the first database based on LSM-trees) for high-throughput analytical and operational workloads. | Starts at **$0.65/node-hour** (Standard Enterprise Edition compute) + **$0.17/GB-month** (SSD storage). | **Free Trial Only:** **10 days** without a billing account (extendable to **90 days** with billing linked); limited to a **1-node SSD cluster** and up to **500 GB** storage. | **~$402.84B** (Alphabet/Google, FY2025) |
+| **[MongoDB Atlas (WiredTiger)](https://www.mongodb.com/atlas)** | Managed MongoDB with WiredTiger (B-tree indexes, optional LSM-tree storage), optimistic concurrency control, checkpoints, and dynamic ticket scheduling. | **Flex Tier** starts at **$0.011/hour** (~$8–$30/month, 5 GB storage); **Dedicated (M10)** starts at **$0.08/hour** (~$56.94/month, 10 GB storage). | **Always Free (M0, Forever):** **512 MB** storage, shared vCPU/RAM, **500** concurrent connections, **100 ops/sec**, ~10 GB/week data transfer (pauses after 30 days of inactivity). | **~$2.46B** (MongoDB, Inc., FY2026) |
 
 ## Open-Source GitHub Projects
 
