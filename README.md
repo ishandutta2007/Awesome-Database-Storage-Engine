@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Database-Storage-Engine/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Database-Storage-Engine?style=flat-square" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Database-Storage-Engine/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Database-Storage-Engine?style=flat-square" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Database-Storage-Engine/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -48,45 +48,45 @@ The broader global **Database Management System (DBMS)** market is valued at **$
 
 ## 🛠️ Open-Source GitHub Projects
 
-*(Sorted descending by GitHub star count)*
+*(Sorted descending by GitHub Stars_Count)*
 
-- **[LevelDB](https://github.com/google/leveldb)** [![GitHub stars](https://img.shields.io/github/stars/google/leveldb?style=social&color=white)](https://github.com/google/leveldb/stargazers)  
+- **[LevelDB](https://github.com/google/leveldb)** [![GitHub_Stars](https://img.shields.io/github/stars/google/leveldb?style=social&color=white)](https://github.com/google/leveldb/stargazers)  
   **Google's original LSM-tree embedded key-value library.** **BSD-3-Clause**, C++. **Leveled compaction**—simpler than RocksDB, less tunable, ideal for learning or simple embedded use. Used in Google Chrome and Riak KV.
 
-- **[RocksDB](https://github.com/facebook/rocksdb)** [![GitHub stars](https://img.shields.io/github/stars/facebook/rocksdb?style=social&color=white)](https://github.com/facebook/rocksdb/stargazers)  
+- **[RocksDB](https://github.com/facebook/rocksdb)** [![GitHub_Stars](https://img.shields.io/github/stars/facebook/rocksdb?style=social&color=white)](https://github.com/facebook/rocksdb/stargazers)  
   **The most widely deployed open-source LSM-tree storage engine.** **Apache 2.0 / GPLv2 dual licensed**, C++ library. Powers MySQL MyRocks, CockroachDB, TiKV, YugabyteDB, Dgraph, and ArangoDB. Highly configurable compaction, bloom filters, and block cache, with trade-offs around write amplification and compaction stalls.
 
-- **[BadgerDB](https://github.com/dgraph-io/badger)** [![GitHub stars](https://img.shields.io/github/stars/dgraph-io/badger?style=social&color=white)](https://github.com/dgraph-io/badger/stargazers)  
+- **[BadgerDB](https://github.com/dgraph-io/badger)** [![GitHub_Stars](https://img.shields.io/github/stars/dgraph-io/badger?style=social&color=white)](https://github.com/dgraph-io/badger/stargazers)  
   **Fast, embeddable key-value database in pure Go with LSM-tree and value log separation.** **Apache-2.0**, pure Go. Stores large values separately from LSM-tree keys, reducing compaction cost for large-value workloads. Used in Dgraph.
 
-- **[InnoDB (MySQL)](https://github.com/mysql/mysql-server)** [![GitHub stars](https://img.shields.io/github/stars/mysql/mysql-server?style=social&color=white)](https://github.com/mysql/mysql-server/stargazers)  
+- **[InnoDB (MySQL)](https://github.com/mysql/mysql-server)** [![GitHub_Stars](https://img.shields.io/github/stars/mysql/mysql-server?style=social&color=white)](https://github.com/mysql/mysql-server/stargazers)  
   **MySQL's default ACID-compliant storage engine with a clustered B-tree index.** Primary key IS the B-tree, delivering predictable 3–5 page I/O lookups and stable p99 latency with mature operational tooling for OLTP workloads.
 
-- **[bbolt](https://github.com/etcd-io/bbolt)** [![GitHub stars](https://img.shields.io/github/stars/etcd-io/bbolt?style=social&color=white)](https://github.com/etcd-io/bbolt/stargazers)  
+- **[bbolt](https://github.com/etcd-io/bbolt)** [![GitHub_Stars](https://img.shields.io/github/stars/etcd-io/bbolt?style=social&color=white)](https://github.com/etcd-io/bbolt/stargazers)  
   **Pure Go B+tree embedded key-value database** (maintained fork of BoltDB used by etcd). **MIT**, pure Go. Read-heavy, simple, zero background compaction—a reliable default for Go embedded KV.
 
-- **[sled](https://github.com/spacejam/sled)** [![GitHub stars](https://img.shields.io/github/stars/spacejam/sled?style=social&color=white)](https://github.com/spacejam/sled/stargazers)  
+- **[sled](https://github.com/spacejam/sled)** [![GitHub_Stars](https://img.shields.io/github/stars/spacejam/sled?style=social&color=white)](https://github.com/spacejam/sled/stargazers)  
   **Modern embedded database in Rust.** Combines a lock-free B+tree / pagecache architecture with high-throughput concurrent access and crash safety.
 
-- **[FASTER](https://github.com/microsoft/FASTER)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/FASTER?style=social&color=white)](https://github.com/microsoft/FASTER/stargazers)  
+- **[FASTER](https://github.com/microsoft/FASTER)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/FASTER?style=social&color=white)](https://github.com/microsoft/FASTER/stargazers)  
   **Microsoft Research's concurrent key-value store & log-structured hybrid engine.** **MIT**, C# and C++. Designed for point lookups and heavy updates larger than memory using a hybrid log and latch-free hash index.
 
-- **[goleveldb](https://github.com/syndtr/goleveldb)** [![GitHub stars](https://img.shields.io/github/stars/syndtr/goleveldb?style=social&color=white)](https://github.com/syndtr/goleveldb/stargazers)  
+- **[goleveldb](https://github.com/syndtr/goleveldb)** [![GitHub_Stars](https://img.shields.io/github/stars/syndtr/goleveldb?style=social&color=white)](https://github.com/syndtr/goleveldb/stargazers)  
   **Pure Go implementation of LevelDB.** Lightweight LSM-tree key-value store for Go projects needing minimal dependencies.
 
-- **[Pebble](https://github.com/cockroachdb/pebble)** [![GitHub stars](https://img.shields.io/github/stars/cockroachdb/pebble?style=social&color=white)](https://github.com/cockroachdb/pebble/stargazers)  
+- **[Pebble](https://github.com/cockroachdb/pebble)** [![GitHub_Stars](https://img.shields.io/github/stars/cockroachdb/pebble?style=social&color=white)](https://github.com/cockroachdb/pebble/stargazers)  
   **CockroachDB's high-performance LSM-tree key-value store in Go.** **BSD-3-Clause**, pure Go. Delivers RocksDB-class LSM performance and strong range scan throughput without CGo dependencies.
 
-- **[redb](https://github.com/cberner/redb)** [![GitHub stars](https://img.shields.io/github/stars/cberner/redb?style=social&color=white)](https://github.com/cberner/redb/stargazers)  
+- **[redb](https://github.com/cberner/redb)** [![GitHub_Stars](https://img.shields.io/github/stars/cberner/redb?style=social&color=white)](https://github.com/cberner/redb/stargazers)  
   **Simple, portable, high-performance, ACID, embedded key-value store in Rust.** **MIT / Apache-2.0**. Uses copy-on-write B-trees inspired by LMDB with a safe Rust API.
 
-- **[NutsDB](https://github.com/nutsdb/nutsdb)** [![GitHub stars](https://img.shields.io/github/stars/nutsdb/nutsdb?style=social&color=white)](https://github.com/nutsdb/nutsdb/stargazers)  
+- **[NutsDB](https://github.com/nutsdb/nutsdb)** [![GitHub_Stars](https://img.shields.io/github/stars/nutsdb/nutsdb?style=social&color=white)](https://github.com/nutsdb/nutsdb/stargazers)  
   **Simple, fast, embeddable, persistent key-value store in pure Go.** **Apache-2.0**. Uses a Bitcask-style append-only model with support for list, set, and sorted-set data structures.
 
-- **[LMDB](https://github.com/LMDB/lmdb)** [![GitHub stars](https://img.shields.io/github/stars/LMDB/lmdb?style=social&color=white)](https://github.com/LMDB/lmdb/stargazers)  
+- **[LMDB](https://github.com/LMDB/lmdb)** [![GitHub_Stars](https://img.shields.io/github/stars/LMDB/lmdb?style=social&color=white)](https://github.com/LMDB/lmdb/stargazers)  
   **Ultra-fast embedded B-tree with copy-on-write and no WAL.** Memory-mapped, crash-safe by design with a single-writer / concurrent-reader model. Ideal for read-heavy embedded workloads.
 
-- **[WiredTiger](https://github.com/wiredtiger/wiredtiger)** [![GitHub stars](https://img.shields.io/github/stars/wiredtiger/wiredtiger?style=social&color=white)](https://github.com/wiredtiger/wiredtiger/stargazers)  
+- **[WiredTiger](https://github.com/wiredtiger/wiredtiger)** [![GitHub_Stars](https://img.shields.io/github/stars/wiredtiger/wiredtiger?style=social&color=white)](https://github.com/wiredtiger/wiredtiger/stargazers)  
   **MongoDB's default storage engine with B-tree indexes and optional LSM-tree storage.** Features optimistic concurrency control, checkpoints, and high-concurrency scalability.
 
 **Choosing an Engine**: Choose **RocksDB** or **Pebble** for high-write LSM-tree workloads, **BadgerDB** for large-value Go workloads, **InnoDB** for OLTP with range scans, **LMDB** or **redb** for read-heavy crash-safe embedded storage without WAL, and **FASTER** for hybrid-log point-lookup workloads.
