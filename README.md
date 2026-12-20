@@ -48,7 +48,7 @@ The broader global **Database Management System (DBMS)** market is valued at **$
 
 ## 🛠️ Open-Source GitHub Projects
 
-*(Sorted descending by GitHub Stars_Count)*
+*(Sorted descending by GitHub_Stars_Count)*
 
 - **[LevelDB](https://github.com/google/leveldb)** [![GitHub_Stars](https://img.shields.io/github/stars/google/leveldb?style=social&color=white)](https://github.com/google/leveldb/stargazers)  
   **Google's original LSM-tree embedded key-value library.** **BSD-3-Clause**, C++. **Leveled compaction**—simpler than RocksDB, less tunable, ideal for learning or simple embedded use. Used in Google Chrome and Riak KV.
